@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events | Luca Ziprani</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Luca Ziprani</a>
+    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li class="has-dropdown">
+        <a>Work</a>
+        <div class="dropdown">
+          <a href="work-paid-social.html">Paid Social</a>
+          <a href="work-email.html">Email Marketing</a>
+          <a href="work-leadgen.html">Lead Generation</a>
+          <a href="work-ecommerce.html">eCommerce Content</a>
+          <a href="work-events.html">Events</a>
+          <a href="work-design.html">Design &amp; Editorial</a>
+          <a href="work-content.html">Content &amp; Copywriting</a>
+        </div>
+      </li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in touch</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Work / Events</span>
+    <h1>Alcova, Milan Design Week 2022</h1>
+    <p class="lead">Event promotion for 4Spaces and ZigZagZurich at one of the main venues of Milan Design Week.</p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section">
+    <h2>Digitally printed drapery installation</h2>
+    <p class="desc">4Spaces and ZigZagZurich designed and contributed the drapery installation at the Cut Off Bar at Alcova during Milan Design Week, June 2022, showing digital printing on sheer textile. I organised the company's presence: costs and logistics with the organisers, the brochure and press release, and networking on site. Photos: 4Spaces. <a href="https://www.4spaces.ch/blogs/news/4spaces-x-alcova-at-milan-design-week-2022">Read the original post on the 4Spaces site.</a></p>
+    <div class="img-row cols-3">
+      <div class="img-card"><img src="images/alcova-1.jpg" alt="Drapery installation at the Cut Off Bar, Alcova"><p class="cap">The Cut Off Bar at Alcova with the printed drapery</p></div>
+      <div class="img-card"><img src="images/alcova-2.jpg" alt="Printed sheer curtains behind a hanging lamp"><p class="cap">Digital print on sheer textile</p></div>
+      <div class="img-card"><img src="images/alcova-4.jpg" alt="Curtain detail with lamp and flowers"><p class="cap">Installation detail</p></div>
+    </div>
+    <div class="img-row cols-2" style="margin-top:20px;">
+      <div class="img-card"><img src="images/alcova-3.jpg" alt="Curtains with vase and orchid"><p class="cap">Colour gradient across the curtains</p></div>
+      <div class="img-card"><img src="images/alcova-5.jpg" alt="Teal curtain with red flowers"><p class="cap">Installation detail</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div><a href="index.html" class="logo">Luca Ziprani</a></div>
+    <ul class="footer-links">
+      <li><a href="work-paid-social.html">Paid Social</a></li>
+      <li><a href="work-email.html">Email</a></li>
+      <li><a href="work-leadgen.html">Lead Generation</a></li>
+      <li><a href="work-ecommerce.html">eCommerce</a></li>
+      <li><a href="work-events.html">Events</a></li>
+      <li><a href="work-design.html">Design</a></li>
+      <li><a href="work-content.html">Writing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Luca Ziprani. Zürich &amp; Milan.</div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  document.querySelectorAll('.has-dropdown > a').forEach(el => {
+    el.addEventListener('click', (e) => {
+      if (window.innerWidth <= 640) { e.preventDefault(); el.parentElement.classList.toggle('open'); }
+    });
+  });
+</script>
+
+</body>
+</html>

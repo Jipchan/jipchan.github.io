@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lead Generation | Luca Ziprani</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Luca Ziprani</a>
+    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li class="has-dropdown">
+        <a>Work</a>
+        <div class="dropdown">
+          <a href="work-paid-social.html">Paid Social</a>
+          <a href="work-email.html">Email Marketing</a>
+          <a href="work-leadgen.html">Lead Generation</a>
+          <a href="work-ecommerce.html">eCommerce Content</a>
+          <a href="work-events.html">Events</a>
+          <a href="work-design.html">Design &amp; Editorial</a>
+          <a href="work-content.html">Content &amp; Copywriting</a>
+        </div>
+      </li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in touch</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Work / Lead Generation</span>
+    <h1>Lead Generation and Reporting: Skillfinder International</h1>
+    <p class="lead">Skillfinder is a tech and fintech recruitment firm. I built its B2B digital marketing and lead generation from scratch across the UK, Czech Republic and Luxembourg: website, SEO, paid media, email and a HubSpot CRM.</p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section">
+    <h2>From first contact to qualified lead</h2>
+    <p class="desc">Candidates and enquiries came in through the website, social media, LinkedIn, Indeed, Monster and specialist job boards. For website applications I screened each one, allocated it to the right recruiting team and collected the team's feedback on the quality of the lead, before their own recruitment sales process took over.</p>
+  </div>
+
+  <div class="section">
+    <h2>Reporting on every channel</h2>
+    <p class="desc">I reported weekly, monthly, quarterly and yearly on each lead generation channel and its ROI, across the website, social media, LinkedIn, Indeed, Monster and specialist job boards.</p>
+  </div>
+
+  <div class="section">
+    <h2>Results and scope</h2>
+    <ul class="points">
+      <li>Lead generation and sign-ups grew 100 to 300% quarter on quarter.</li>
+      <li>Built the website, SEO, paid media, email and HubSpot CRM setup from scratch for the UK, Czech Republic and Luxembourg.</li>
+      <li>Ran the social channels and newsletters, and led a team of 3 plus 2 freelancers as project manager.</li>
+      <li>At CareerFoundry I built GA4 and Looker Studio dashboards for clients, tied to each client's KPIs, and presented the results every month.</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div><a href="index.html" class="logo">Luca Ziprani</a></div>
+    <ul class="footer-links">
+      <li><a href="work-paid-social.html">Paid Social</a></li>
+      <li><a href="work-email.html">Email</a></li>
+      <li><a href="work-leadgen.html">Lead Generation</a></li>
+      <li><a href="work-ecommerce.html">eCommerce</a></li>
+      <li><a href="work-events.html">Events</a></li>
+      <li><a href="work-design.html">Design</a></li>
+      <li><a href="work-content.html">Writing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Luca Ziprani. Zürich &amp; Milan.</div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  document.querySelectorAll('.has-dropdown > a').forEach(el => {
+    el.addEventListener('click', (e) => {
+      if (window.innerWidth <= 640) { e.preventDefault(); el.parentElement.classList.toggle('open'); }
+    });
+  });
+</script>
+
+</body>
+</html>
