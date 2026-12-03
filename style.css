@@ -273,6 +273,7 @@ h1, h2, h3 {
 
 .img-card { }
 .img-card img {
+  height: auto;
   border-radius: 6px;
   border: 1px solid var(--line);
   width: 100%;
@@ -303,6 +304,7 @@ h1, h2, h3 {
 .article-item:first-child { border-top: 1px solid var(--line); }
 
 .article-item img {
+  height: auto;
   border-radius: 5px;
   aspect-ratio: 4/3;
   object-fit: cover;
