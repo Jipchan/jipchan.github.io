@@ -422,3 +422,10 @@ h1, h2, h3 {
   .stats.three { grid-template-columns: 1fr 1fr; }
   .stats.three .stat:last-child { grid-column: span 2; }
 }
+
+.cat-card.cat-last { display: flex; flex-direction: column; }
+.cat-card.cat-last .thumb { flex: 1; }
+@media (min-width: 641px) and (max-width: 860px) {
+  .cat-card.cat-last { grid-column: span 2; }
+  .cat-card.cat-last .thumb { aspect-ratio: auto; min-height: 150px; flex: none; }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO, AEO &amp; GEO | Luca Ziprani</title>
+<meta name="description" content="Luca Ziprani's SEO and AI search work: on-page SEO, schema markup, AEO and GEO, with HubSpot and Semrush certifications.">
+<link rel="canonical" href="https://jipchan.github.io/work-search.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Luca Ziprani</a>
+    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li class="has-dropdown">
+        <a>Work</a>
+        <div class="dropdown">
+          <a href="work-paid-social.html">Paid Social</a>
+          <a href="work-search.html">SEO &amp; AI Search</a>
+          <a href="work-email.html">Email Marketing</a>
+          <a href="work-leadgen.html">Lead Generation</a>
+          <a href="work-ecommerce.html">eCommerce Content</a>
+          <a href="work-events.html">Events</a>
+          <a href="work-design.html">Design &amp; Editorial</a>
+          <a href="work-content.html">Content &amp; Copywriting</a>
+        </div>
+      </li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in touch</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Work / SEO &amp; AI Search</span>
+    <h1>SEO and AI Search: AEO and GEO</h1>
+    <p class="lead">SEO was one of my main areas at ZigZagZurich, Skillfinder and CareerFoundry, working in Semrush and Ahrefs. My work on AI answer engines builds on it.</p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section">
+    <h2>Search engine optimisation</h2>
+    <ul class="points">
+      <li>ZigZagZurich: product pages and on-page SEO across the Shopify store.</li>
+      <li>Skillfinder International: website and SEO built from scratch for the UK, Czech Republic and Luxembourg.</li>
+      <li>CareerFoundry: taught SEO to digital marketing learners.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Answer engine and generative engine optimisation</h2>
+    <ul class="points">
+      <li>Taught AEO and GEO at CareerFoundry as part of the SEO course.</li>
+      <li>Applied it on client websites built on Shopify and WordPress: schema markup for organisations, personal brands, products and services, along with brand identity and authority.</li>
+      <li>At ZigZagZurich, after ChatGPT launched and before I left in early 2023, I started adapting product pages and affiliate links for AI answer engines.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Certifications</h2>
+    <ul class="points">
+      <li>AEO Fundamentals, HubSpot Academy</li>
+      <li>AI Visibility Essentials, Semrush Academy</li>
+      <li>AI Search Operating System, Semrush Academy</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div><a href="index.html" class="logo">Luca Ziprani</a></div>
+    <ul class="footer-links">
+      <li><a href="work-paid-social.html">Paid Social</a></li><li><a href="work-search.html">SEO</a></li>
+      <li><a href="work-email.html">Email</a></li>
+      <li><a href="work-leadgen.html">Lead Generation</a></li>
+      <li><a href="work-ecommerce.html">eCommerce</a></li>
+      <li><a href="work-events.html">Events</a></li>
+      <li><a href="work-design.html">Design</a></li>
+      <li><a href="work-content.html">Writing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Luca Ziprani. Milan &amp; Zürich.</div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  document.querySelectorAll('.has-dropdown > a').forEach(el => {
+    el.addEventListener('click', (e) => {
+      if (window.innerWidth <= 640) { e.preventDefault(); el.parentElement.classList.toggle('open'); }
+    });
+  });
+</script>
+
+</body>
+</html>
