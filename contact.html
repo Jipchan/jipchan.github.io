@@ -46,7 +46,17 @@
   <span class="eyebrow">Get in touch</span>
   <h1>Let's talk.</h1>
   <p class="lead">Open to digital marketing, eCommerce and content roles across Switzerland and Europe. Based in Milan and Zürich, open to relocation.</p>
-  <a href="mailto:lziprani@gmail.com" class="contact-email">lziprani@gmail.com</a>
+  <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="ff5b4dba-ba39-4b6a-b17b-c7ee239fdf4a">
+    <input type="hidden" name="subject" value="New message from your portfolio">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+    <label>Name<input type="text" name="name" autocomplete="name" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Message<textarea name="message" rows="6" required></textarea></label>
+    <button type="submit" class="btn btn-primary">Send message</button>
+    <p class="form-status" id="formStatus" role="status"></p>
+    <p class="form-note">Your message is delivered by Web3Forms.</p>
+  </form>
   <p class="lead" style="margin:28px auto 0;"><a href="https://linkedin.com/in/lucaziprani">linkedin.com/in/lucaziprani</a></p>
 </section>
 
@@ -75,6 +85,26 @@
     el.addEventListener('click', (e) => {
       if (window.innerWidth <= 640) { e.preventDefault(); el.parentElement.classList.toggle('open'); }
     });
+  });
+</script>
+
+<script>
+  const form = document.getElementById('contactForm'), status = document.getElementById('formStatus');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const button = form.querySelector('button');
+    button.disabled = true;
+    status.textContent = 'Sending...';
+    try {
+      const res = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+      const data = await res.json();
+      if (!data.success) throw new Error();
+      form.reset();
+      status.textContent = 'Thank you. Your message has been sent.';
+    } catch (err) {
+      status.textContent = 'The message did not go through. Please try again, or write to me on LinkedIn.';
+    }
+    button.disabled = false;
   });
 </script>
 

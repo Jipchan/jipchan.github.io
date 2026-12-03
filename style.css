@@ -431,3 +431,13 @@ h1, h2, h3 {
   .cat-card.cat-last { grid-column: span 2; }
   .cat-card.cat-last .thumb { aspect-ratio: auto; min-height: 150px; flex: none; }
 }
+
+.contact-form { max-width: 480px; margin: 0 auto; text-align: left; display: flex; flex-direction: column; gap: 16px; }
+.contact-form label { font-size: 0.85rem; color: var(--ink-soft); display: flex; flex-direction: column; gap: 6px; }
+.contact-form input, .contact-form textarea { font: inherit; font-size: 1rem; color: var(--ink); background: var(--white); border: 1px solid var(--line); border-radius: 4px; padding: 11px 12px; width: 100%; box-sizing: border-box; }
+.contact-form textarea { resize: vertical; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.contact-form button { cursor: pointer; align-self: flex-start; font-family: inherit; }
+.contact-form button:disabled { opacity: 0.6; }
+.form-status { font-size: 0.95rem; color: var(--accent); margin: 0; min-height: 1.4em; }
+.form-note { font-size: 0.8rem; color: var(--ink-faint); margin: 0; }
