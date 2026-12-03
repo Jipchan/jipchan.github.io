@@ -1,216 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
 <meta name="robots" content="noindex, nofollow">
-<title>Luca Ziprani | Digital Marketing Portfolio</title>
-<meta name="description" content="Paid media, email, content and lead generation work by Luca Ziprani.">
-<style>
-  :root {
-    --navy: #1B2A49;
-    --text: #222222;
-    --grey: #555555;
-    --light: #8a8f98;
-    --bg: #FAFAF7;
-    --line: #dcdcd6;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
-  }
-  a { color: var(--navy); }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
-
-  header.hero { padding: 88px 0 56px; border-bottom: 1px solid var(--line); }
-  header.hero h1 { font-size: 46px; line-height: 1.1; margin: 0 0 10px; color: var(--navy); font-weight: 700; letter-spacing: -0.5px; }
-  header.hero .role { font-size: 20px; color: var(--grey); margin: 0 0 22px; }
-  header.hero .meta { font-size: 15px; color: var(--grey); margin: 0; }
-  header.hero .meta a { margin-right: 18px; }
-  nav.jump { margin-top: 28px; font-size: 14px; }
-  nav.jump a { margin-right: 16px; text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; color: var(--grey); }
-  nav.jump a:hover { color: var(--navy); border-color: var(--navy); }
-
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-bottom: 1px solid var(--line); }
-  .stat { padding: 30px 22px 30px 0; }
-  .stat + .stat { padding-left: 22px; border-left: 1px solid var(--line); }
-  .stat .n { font-size: 27px; color: var(--navy); font-weight: 700; line-height: 1.15; }
-  .stat .l { font-size: 14px; color: var(--grey); margin-top: 6px; line-height: 1.45; }
-
-  section { padding: 64px 0 8px; }
-  section h2 { font-size: 28px; color: var(--navy); margin: 0 0 6px; font-weight: 700; letter-spacing: -0.2px; }
-  section .tag { font-size: 14px; color: var(--light); margin: 0 0 18px; text-transform: uppercase; letter-spacing: 1px; }
-  section p.intro { max-width: 760px; color: var(--grey); margin: 0 0 28px; }
-  hr.sep { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
-
-  .grid { display: grid; gap: 28px; }
-  .g2 { grid-template-columns: repeat(2, 1fr); }
-  .g3 { grid-template-columns: repeat(3, 1fr); }
-  figure { margin: 0; }
-  figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); background: #fff; }
-  .g3 figure img { aspect-ratio: 4 / 5; object-fit: cover; }
-  figcaption { font-size: 14px; color: var(--grey); margin-top: 8px; line-height: 1.45; }
-
-  ul.facts { padding-left: 20px; max-width: 760px; color: var(--grey); margin: 0 0 28px; }
-  ul.facts li { margin-bottom: 6px; }
-
-  ul.articles { list-style: none; padding: 0; margin: 0; max-width: 760px; }
-  ul.articles li { padding: 14px 0; border-top: 1px solid var(--line); }
-  ul.articles li:last-child { border-bottom: 1px solid var(--line); }
-  ul.articles .t { color: var(--text); font-size: 18px; }
-  ul.articles .d { color: var(--grey); font-size: 14px; }
-
-  .certs { margin-top: 18px; color: var(--grey); font-size: 15px; max-width: 760px; }
-
-  footer { padding: 64px 0 72px; margin-top: 56px; border-top: 1px solid var(--line); color: var(--grey); font-size: 15px; }
-  footer h2 { margin-bottom: 10px; }
-
-  @media (max-width: 760px) {
-    header.hero { padding: 56px 0 40px; }
-    header.hero h1 { font-size: 34px; }
-    .stats { grid-template-columns: 1fr 1fr; }
-    .stat, .stat + .stat { padding: 22px 14px 22px 0; border-left: 0; }
-    .stat:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--line); }
-    .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
-    .g2, .g3 { grid-template-columns: 1fr; }
-    section { padding-top: 48px; }
-  }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luca Ziprani | Digital Marketing &amp; eCommerce</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="hero">
-  <div class="wrap">
-    <h1>Luca Ziprani</h1>
-    <p class="role">Digital marketing: paid media, content and lead generation</p>
-    <p class="meta">Milan, Italy. Open to relocation.</p>
-    <p class="meta" style="margin-top:6px;">
-      <a href="mailto:lziprani@gmail.com">lziprani@gmail.com</a>
-      <a href="https://linkedin.com/in/lucaziprani">linkedin.com/in/lucaziprani</a>
-    </p>
-    <nav class="jump">
-      <a href="#paid">Paid social</a>
-      <a href="#email">Email</a>
-      <a href="#leads">Lead generation</a>
-      <a href="#events">Events</a>
-      <a href="#ecommerce">eCommerce</a>
-      <a href="#content">Content</a>
-    </nav>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Luca Ziprani</a>
+    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li class="has-dropdown">
+        <a>Work</a>
+        <div class="dropdown">
+          <a href="work-paid-social.html">Paid Social</a>
+          <a href="work-email.html">Email Marketing</a>
+          <a href="work-leadgen.html">Lead Generation</a>
+          <a href="work-ecommerce.html">eCommerce Content</a>
+          <a href="work-events.html">Events</a>
+          <a href="work-design.html">Design &amp; Editorial</a>
+          <a href="work-content.html">Content &amp; Copywriting</a>
+        </div>
+      </li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in touch</a></li>
+    </ul>
   </div>
-</header>
+</nav>
 
-<div class="wrap">
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Digital Marketing &amp; eCommerce</span>
+        <h1>The best marketing doesn't feel like marketing.</h1>
+        <p class="lead">Eight years across stakeholder management, CRM, paid social, web marketing content and eCommerce, spanning FinTech, home textiles and consumer goods. Based in Milan, open to relocation.</p>
+        <div class="hero-ctas">
+          <a href="#work" class="btn btn-primary">View work</a>
+          <a href="contact.html" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+      <div>
+        <svg class="zigzag" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+          <polyline points="20,260 90,90 160,220 230,60 300,200 380,40" fill="none" stroke="#24466B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+          <polyline points="20,260 90,90 160,220 230,60 300,200 380,40" fill="none" stroke="#C0923F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 14" opacity="0.9" transform="translate(10,14)"/>
+          <circle cx="20" cy="260" r="5" fill="#1C2126"/>
+          <circle cx="380" cy="40" r="5" fill="#1C2126"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="container">
   <div class="stats">
     <div class="stat"><div class="n">5k to 50k</div><div class="l">Monthly ad budget, rising to 50k in the Black Friday period</div></div>
     <div class="stat"><div class="n">ROAS 3.0 to 9.0</div><div class="l">On key products across Google Ads and Meta Ads</div></div>
     <div class="stat"><div class="n">+7% and +5%</div><div class="l">Black Friday sales growth in two consecutive years, the best in company history</div></div>
     <div class="stat"><div class="n">+100 to 300%</div><div class="l">Lead and sign-up growth, quarter on quarter, at Skillfinder</div></div>
   </div>
-</div>
+</section>
 
-<div class="wrap">
+<section id="work" class="container">
+  <div class="cat-grid">
 
-  <section id="paid">
-    <h2>Paid social</h2>
-    <p class="tag">Meta Ads, ZigZagZurich</p>
-    <p class="intro">Ad creative concepted, produced and managed for ZigZagZurich, a Swiss artist textile eCommerce brand on Shopify. Prospecting, retargeting, seasonal promotions and giveaways on Facebook and Instagram, with product photography direction, copy in English and German, and full campaign management in Meta Ads Manager. Budget was about 5k a month and reached 50k in the Black Friday period.</p>
-    <div class="grid g2">
-      <figure><img src="img/ad-beach-towel.jpg" alt="Beach towel ad for the German market" loading="lazy"><figcaption>Beach towel campaign for the German market, lifestyle creative</figcaption></figure>
-      <figure><img src="img/ad-home-textiles.jpg" alt="Home textiles prospecting ad" loading="lazy"><figcaption>Home textiles prospecting, interior lifestyle creative</figcaption></figure>
-      <figure><img src="img/ad-black-friday.jpg" alt="Black Friday early access ad" loading="lazy"><figcaption>Black Friday early access, promo code campaign</figcaption></figure>
-      <figure><img src="img/ad-giveaway.jpg" alt="CHF 2000 giveaway video ad" loading="lazy"><figcaption>CHF 2000 home makeover giveaway, video ad for lead generation</figcaption></figure>
-      <figure><img src="img/ad-brand-video.jpg" alt="Brand video ad" loading="lazy"><figcaption>Brand video ad, Swiss lifestyle creative</figcaption></figure>
-      <figure><img src="img/ad-product-video.jpg" alt="Product video ad" loading="lazy"><figcaption>Product video ad, textile detail creative</figcaption></figure>
+    <a href="work-paid-social.html" class="cat-card">
+      <div class="thumb"><img src="images/paid-social-1.jpg" alt="Paid social ad creative"></div>
+      <div class="body">
+        <h3>Paid Social</h3>
+        <p>Meta ad creative and campaign management for ZigZagZurich, EN &amp; DE markets.</p>
+      </div>
+    </a>
+
+    <a href="work-email.html" class="cat-card">
+      <div class="thumb"><img src="images/email-dupasquier-1.jpg" alt="Email campaign design"></div>
+      <div class="body">
+        <h3>Email Marketing</h3>
+        <p>Klaviyo campaign design, copy and segmentation across two full collection launches.</p>
+      </div>
+    </a>
+
+    <a href="work-leadgen.html" class="cat-card">
+      <div class="thumb" style="display:flex;align-items:center;justify-content:center;background:var(--accent);">
+        <span style="font-family:'Newsreader',serif;color:var(--paper);font-size:1.5rem;padding:20px;text-align:center;">First contact to qualified lead</span>
+      </div>
+      <div class="body">
+        <h3>Lead Generation</h3>
+        <p>B2B lead generation built from scratch, with channel ROI reporting, at Skillfinder International.</p>
+      </div>
+    </a>
+
+    <a href="work-ecommerce.html" class="cat-card">
+      <div class="thumb"><img src="https://zigzagzurich.com/cdn/shop/collections/104720260.jpg?v=1774968249&width=1024" alt="ZigZagZurich Shopify store"></div>
+      <div class="body">
+        <h3>eCommerce &amp; Shopify</h3>
+        <p>Full Shopify ownership: site build, product pages, SEO.</p>
+      </div>
+    </a>
+
+    <a href="work-events.html" class="cat-card">
+      <div class="thumb"><img src="images/alcova-1.jpg" alt="Drapery installation at Alcova"></div>
+      <div class="body">
+        <h3>Events</h3>
+        <p>Alcova at Milan Design Week 2022: a digitally printed drapery installation.</p>
+      </div>
+    </a>
+
+    <a href="work-design.html" class="cat-card">
+      <div class="thumb"><img src="images/design-switzerland-1.jpg" alt="Editorial design brochure"></div>
+      <div class="body">
+        <h3>Design &amp; Editorial</h3>
+        <p>Branded info-graphic layouts.</p>
+      </div>
+    </a>
+
+    <a href="work-content.html" class="cat-card">
+      <div class="thumb"><img src="images/article-ireland.jpg" alt="Published articles"></div>
+      <div class="body">
+        <h3>Content &amp; Copywriting</h3>
+        <p>Published B2B thought leadership for a FinTech recruitment audience, LinkedIn Pulse.</p>
+      </div>
+    </a>
+
+    <a href="contact.html" class="cat-card cat-wide">
+      <div class="thumb" style="display:flex;align-items:center;justify-content:center;background:var(--ink);">
+        <span style="font-family:'Newsreader',serif;color:var(--paper);font-size:1.6rem;padding:20px;text-align:center;">Let's talk</span>
+      </div>
+      <div class="body">
+        <h3>Get in touch</h3>
+        <p>Open to digital marketing, eCommerce, account management and content roles.</p>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <a href="index.html" class="logo">Luca Ziprani</a>
     </div>
-  </section>
-
-  <hr class="sep">
-
-  <section id="email">
-    <h2>Email marketing</h2>
-    <p class="tag">Klaviyo, ZigZagZurich</p>
-    <p class="intro">Campaigns and flows for ZigZagZurich's English and German subscribers: collection launches, seasonal campaigns and automated flows, from layout and art direction to copy, segmentation and send.</p>
-    <div class="grid g2" style="max-width:720px;">
-      <figure><img src="img/email-du-pasquier.jpg" alt="Du Pasquier and Sowden collection launch email in German" loading="lazy"><figcaption>Du Pasquier &amp; Sowden knitted collection launch, German segment</figcaption></figure>
-      <figure><img src="img/email-spring.jpg" alt="Spring Collection 22 seasonal email" loading="lazy"><figcaption>Spring Collection '22, seasonal campaign</figcaption></figure>
-    </div>
-  </section>
-
-  <hr class="sep">
-
-  <section id="leads">
-    <h2>Lead generation and reporting</h2>
-    <p class="tag">Skillfinder International, 2017 to 2019</p>
-    <p class="intro">Skillfinder is a tech and fintech recruitment firm. I built its B2B digital marketing and lead generation from scratch across the UK, Czech Republic and Luxembourg: website, SEO, paid media, email and a HubSpot CRM.</p>
-    <ul class="facts">
-      <li>Followed the pipeline from first contact to qualified lead: screened inbound applications, allocated them to the right recruiting team and collected the team's feedback on lead quality.</li>
-      <li>Reported weekly, monthly, quarterly and yearly on each lead generation channel and its ROI, including the website, social media, LinkedIn, Indeed, Monster and specialist job boards.</li>
-      <li>Lead generation and sign-ups grew 100 to 300% quarter on quarter.</li>
-      <li>Ran the social channels and newsletters, and led a team of 3 plus 2 freelancers as project manager.</li>
+    <ul class="footer-links">
+      <li><a href="work-paid-social.html">Paid Social</a></li>
+      <li><a href="work-email.html">Email</a></li>
+      <li><a href="work-leadgen.html">Lead Generation</a></li>
+      <li><a href="work-ecommerce.html">eCommerce</a></li>
+      <li><a href="work-events.html">Events</a></li>
+      <li><a href="work-design.html">Design</a></li>
+      <li><a href="work-content.html">Writing</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
-    <p class="intro" style="margin-bottom:0;">At CareerFoundry I also built GA4 and Looker Studio dashboards tied to each client's KPIs, and presented results to clients every month.</p>
-  </section>
-
-  <hr class="sep">
-
-  <section id="events">
-    <h2>Events</h2>
-    <p class="tag">Alcova, Milan Design Week 2022</p>
-    <p class="intro">4Spaces and ZigZagZurich designed and contributed the digitally printed drapery installation at the Cut Off Bar at Alcova during Milan Design Week. I organised the company's presence: costs and logistics with the organisers, the brochure and press release, and networking on site. Read the <a href="https://www.4spaces.ch/blogs/news/4spaces-x-alcova-at-milan-design-week-2022">original post on the 4Spaces site</a>.</p>
-    <div class="grid g3">
-      <figure><img src="img/alcova-1.jpg" alt="Drapery installation at the Cut Off Bar, Alcova" loading="lazy"><figcaption>Drapery installation at the Cut Off Bar, Alcova</figcaption></figure>
-      <figure><img src="img/alcova-2.jpg" alt="Printed curtains behind a hanging lamp" loading="lazy"><figcaption>Digital print on sheer textile</figcaption></figure>
-      <figure><img src="img/alcova-4.jpg" alt="Curtain detail with lamp and flowers" loading="lazy"><figcaption>Installation detail</figcaption></figure>
-    </div>
-    <p class="certs" style="margin-top:16px;">Photos: 4Spaces.</p>
-  </section>
-
-  <hr class="sep">
-
-  <section id="ecommerce">
-    <h2>eCommerce</h2>
-    <p class="tag">nanai berlin</p>
-    <p class="intro">Helped the founder of nanai berlin, a vegan baby shoe brand, set up the Shopify store and connect email, Google and Meta, including product catalogues, and helped with the Google Ads and Facebook Ads.</p>
-    <div class="grid g2" style="max-width:720px;">
-      <figure><img src="img/nanai-salvia.jpg" alt="Salvia crawling shoes product presentation" loading="lazy"><figcaption>Product presentation, Salvia crawling shoes</figcaption></figure>
-      <figure><img src="img/nanai-giftcard.jpg" alt="Gift card merchandising" loading="lazy"><figcaption>Gift card merchandising, lifestyle presentation</figcaption></figure>
-    </div>
-  </section>
-
-  <hr class="sep">
-
-  <section id="content">
-    <h2>Content and copywriting</h2>
-    <p class="tag">Skillfinder International, published on LinkedIn Pulse</p>
-    <p class="intro">B2B articles written to position the firm's consultants as subject experts in complex financial topics: thought leadership, market analysis and location guides.</p>
-    <ul class="articles">
-      <li><div class="t">The Banking Migration to Ireland</div><div class="d">Post-Brexit financial hub analysis</div></li>
-      <li><div class="t">Collateral Squeeze</div><div class="d">Derivatives and collateral management explainer</div></li>
-      <li><div class="t">SimCorp Market Trends</div><div class="d">FinTech platform market analysis</div></li>
-      <li><div class="t">Core Banking Systems 101</div><div class="d">Technical explainer for non-specialists</div></li>
-      <li><div class="t">Why Gender Diversity Leads to Success</div><div class="d">Diversity and inclusion thought leadership</div></li>
-      <li><div class="t">Considering a Move to Singapore?</div><div class="d">Talent relocation guide</div></li>
-      <li><div class="t">Why Choose Paris? Living in Switzerland. Luxembourg FinTech Hub.</div><div class="d">European location guide series</div></li>
-    </ul>
-    <p class="certs">Also: recruitment brand videos shot and edited at Skillfinder, 2016 to 2019.</p>
-    <p class="certs">Certifications in AI search: AEO Fundamentals (HubSpot Academy), AI Visibility Essentials and AI Search Operating System (Semrush Academy).</p>
-  </section>
-
-</div>
-
-<footer>
-  <div class="wrap">
-    <h2>Contact</h2>
-    <p>Luca Ziprani, Milan. Open to relocation.<br>
-    <a href="mailto:lziprani@gmail.com">lziprani@gmail.com</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/lucaziprani">linkedin.com/in/lucaziprani</a></p>
+  </div>
+  <div class="container footer-bottom">
+    &copy; 2026 Luca Ziprani. Milan.
   </div>
 </footer>
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  document.querySelectorAll('.has-dropdown > a').forEach(el => {
+    el.addEventListener('click', (e) => {
+      if (window.innerWidth <= 640) {
+        e.preventDefault();
+        el.parentElement.classList.toggle('open');
+      }
+    });
+  });
+</script>
 
 </body>
 </html>
