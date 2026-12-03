@@ -50,185 +50,204 @@
   }
 }
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-inner">
     <a href="index.html" class="logo">Luca Ziprani</a>
-    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
       <li class="has-dropdown">
-        <a>Work</a>
+        <button type="button" class="drop-btn" aria-expanded="false">Work</button>
         <div class="dropdown">
           <a href="work-paid-social.html">Digital Ads</a>
           <a href="work-search.html">SEO &amp; AI Search</a>
           <a href="work-email.html">Email Marketing</a>
           <a href="work-leadgen.html">Lead Generation</a>
-          <a href="work-ecommerce.html">eCommerce Content</a>
+          <a href="work-ecommerce.html">eCommerce</a>
           <a href="work-events.html">Events</a>
           <a href="work-design.html">Design &amp; Editorial</a>
           <a href="work-content.html">Content &amp; Copywriting</a>
         </div>
       </li>
-      <li><a href="contact.html">Contact</a></li>
       <li><a href="contact.html" class="nav-cta">Get in touch</a></li>
     </ul>
   </div>
 </nav>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div>
-        <span class="eyebrow">Digital Marketing &amp; eCommerce · SEO, AEO &amp; GEO</span>
-        <h1>The best marketing doesn't feel like marketing.</h1>
-        <p class="lead">Eight years across stakeholder management, CRM, digital ads, SEO, web marketing content and eCommerce, spanning FinTech, home textiles and consumer goods. I also work on AI search (AEO and GEO). Based in Milan and Zürich, open to relocation.</p>
-        <div class="hero-ctas">
-          <a href="#work" class="btn btn-primary">View work</a>
-          <a href="contact.html" class="btn btn-outline">Get in touch</a>
-        </div>
+<header class="container hero">
+  <div class="hero-head">
+    <span class="eyebrow">Digital Marketing &amp; eCommerce · SEO, AEO &amp; GEO</span>
+    <h1>The best marketing <em>doesn't feel</em> like marketing.</h1>
+  </div>
+  <div class="collage" id="collage">
+    <figure class="c1" data-depth="14"><img width="722" height="848" src="images/nanai-1.jpg" alt="nanai berlin crawling shoes"></figure>
+    <figure class="c2" data-depth="24"><img width="812" height="932" src="images/alcova-1.jpg" alt="Drapery installation at Alcova"></figure>
+    <figure class="c3" data-depth="36"><img width="353" height="243" src="images/home-ad-field.jpg" alt="Ad creative: a woman wrapped in a blanket in a field"></figure>
+  </div>
+  <div class="hero-body">
+    <p>Eight years in digital ads, SEO, CRM, content and eCommerce, now including AI search (AEO and GEO). Based in Milan and Zürich, open to relocation.</p>
+    <a class="btn dark" href="#work">Follow the thread ↓</a>
+    <a class="btn" href="contact.html">Get in touch</a>
+  </div>
+</header>
+
+<main class="journey" id="work">
+  <svg id="thread" aria-hidden="true"><path id="ghost" stroke="#24466B" stroke-opacity=".14" stroke-width="2" stroke-dasharray="1 9"/><path id="line" stroke="#24466B" stroke-width="3"/><circle id="tip" r="7" fill="#C0923F"/></svg>
+
+  <section class="container chapter">
+    <div class="text reveal">
+      <span class="eyebrow">Digital ads · for a Swiss textile brand</span>
+      <h2>Meta ads with two years of Black Friday growth</h2>
+      <p>Platforms: Meta, Google, Pinterest, TikTok, Bing and LinkedIn. The ads shown are Meta campaigns I ran from concept to management, in English and German.</p>
+      <div class="stats">
+        <div class="stat"><b>Two years up</b><span>Black Friday sales growth in two consecutive years, the best in company history</span></div>
+        <div class="stat"><b>Higher ROAS</b><span>On key products across Google Ads and Meta Ads</span></div>
       </div>
-      <div>
-        <svg class="zigzag" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
-          <polyline points="20,260 90,90 160,220 230,60 300,200 380,40" fill="none" stroke="#24466B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-          <polyline points="20,260 90,90 160,220 230,60 300,200 380,40" fill="none" stroke="#C0923F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 14" opacity="0.9" transform="translate(10,14)"/>
-          <circle cx="20" cy="260" r="5" fill="#1C2126"/>
-          <circle cx="380" cy="40" r="5" fill="#1C2126"/>
-        </svg>
-      </div>
+      <a class="more" href="work-paid-social.html">See the ads →</a>
     </div>
-  </div>
-</section>
+    <span class="knot"></span>
+    <div class="media reveal"><div class="cascade">
+      <a href="work-paid-social.html" tabindex="-1"><img width="280" height="347" loading="lazy" src="images/home-ad-sofa.jpg" alt="Meta ad creative: blanket on a leather sofa"></a>
+      <a href="work-paid-social.html" tabindex="-1"><img width="800" height="800" loading="lazy" src="images/shop-towels.jpg" alt="Beach towels drying by a pool"></a>
+      <a href="work-paid-social.html" tabindex="-1"><img width="196" height="276" loading="lazy" src="images/home-ad-friday.jpg" alt="Black Friday early access ad creative"></a>
+    </div></div>
+  </section>
 
+  <section class="container chapter">
+    <div class="text reveal">
+      <span class="eyebrow">SEO and AI search · AEO and GEO</span>
+      <h2>Being found in search and in AI answers</h2>
+      <p>SEO at a Swiss textile brand, Skillfinder and CareerFoundry. At CareerFoundry I also taught AEO and GEO and applied it on client sites. Certified by HubSpot Academy and Semrush Academy.</p>
+      <a class="more" href="work-search.html">See the search work →</a>
+    </div>
+    <span class="knot"></span>
+    <div class="media reveal"><ol class="flow">
+      <li>Semrush and Ahrefs</li>
+      <li>On-page SEO on Shopify</li>
+      <li>Schema markup on client sites</li>
+      <li>Brand identity and authority</li>
+    </ol></div>
+  </section>
 
-<section class="container">
-  <div class="stats three">
-    <div class="stat"><div class="n">Higher ROAS</div><div class="l">On key products across Google Ads and Meta Ads</div></div>
-    <div class="stat"><div class="n">Two years up</div><div class="l">Black Friday sales growth in two consecutive years, the best in company history</div></div>
-    <div class="stat"><div class="n">+100 to 300%</div><div class="l">Lead and sign-up growth, quarter on quarter, at Skillfinder</div></div>
-  </div>
-</section>
+  <section class="container chapter">
+    <div class="text reveal">
+      <span class="eyebrow">Email marketing · for a Swiss textile brand</span>
+      <h2>Collection launches, from layout to send</h2>
+      <p>Klaviyo campaigns and automated flows for English and German subscribers. I handled art direction, copy and segmentation.</p>
+      <a class="more" href="work-email.html">Open the emails →</a>
+    </div>
+    <span class="knot"></span>
+    <div class="media reveal"><div class="shots pair mail">
+      <a href="work-email.html" tabindex="-1"><img width="600" height="384" loading="lazy" src="images/home-email-room.jpg" alt="Spring collection email image of a bedroom opening onto a garden"></a>
+      <a href="work-email.html" tabindex="-1"><img width="600" height="954" loading="lazy" src="images/home-email-blankets.jpg" alt="Blanket designs in a launch email"></a>
+    </div></div>
+  </section>
 
-<section id="work" class="container">
-  <div class="cat-grid">
-
-    <a href="work-paid-social.html" class="cat-card">
-      <div class="thumb"><img width="800" height="800" src="images/shop-towels.jpg" alt="Beach towels drying by a pool"></div>
-      <div class="body">
-        <h3>Digital Ads</h3>
-        <p>Campaigns on Meta, Google, Pinterest, TikTok, Bing and LinkedIn.</p>
+  <section class="container chapter">
+    <div class="text reveal">
+      <span class="eyebrow">Lead generation · at Skillfinder International</span>
+      <h2>Lead generation built from scratch in three countries</h2>
+      <p>Website, SEO, paid media, email and HubSpot CRM for the UK, Czech Republic and Luxembourg.</p>
+      <div class="stats">
+        <div class="stat"><b>+100 to 300%</b><span>Lead and sign-up growth, quarter on quarter</span></div>
       </div>
-    </a>
+      <a class="more" href="work-leadgen.html">How it worked →</a>
+    </div>
+    <span class="knot"></span>
+    <div class="media reveal"><ol class="flow">
+      <li>Website, social and job boards</li>
+      <li>Application screened</li>
+      <li>Sent to the right team</li>
+      <li>Feedback on lead quality</li>
+    </ol></div>
+  </section>
 
-    <a href="work-search.html" class="cat-card">
-      <div class="thumb" style="display:flex;align-items:center;justify-content:center;background:var(--accent-warm);">
-        <span style="font-family:'Newsreader',serif;color:var(--ink);font-size:1.5rem;padding:20px;text-align:center;">SEO · AEO · GEO</span>
-      </div>
-      <div class="body">
-        <h3>SEO &amp; AI Search</h3>
-        <p>On-page SEO, schema markup and optimisation for AI answer engines.</p>
-      </div>
-    </a>
+  <section class="container chapter">
+    <div class="text reveal">
+      <span class="eyebrow">eCommerce · a Swiss textile brand and nanai berlin</span>
+      <h2>Shopify stores, from full ownership to first setup</h2>
+      <p>I ran the textile brand's store, including product pages, SEO and merchandising. For nanai berlin I helped the founder set up the store and connect email, Google and Meta.</p>
+      <a class="more" href="work-ecommerce.html">Visit the shop work →</a>
+    </div>
+    <span class="knot"></span>
+    <div class="media reveal"><div class="shots pair">
+      <a href="work-ecommerce.html" tabindex="-1"><img width="722" height="848" loading="lazy" src="images/nanai-1.jpg" alt="nanai berlin crawling shoes"></a>
+      <a href="work-ecommerce.html" tabindex="-1"><img width="784" height="914" loading="lazy" src="images/nanai-2.jpg" alt="nanai berlin gift card"></a>
+    </div><p class="credit">Pictured: nanai berlin</p></div>
+  </section>
 
-    <a href="work-email.html" class="cat-card">
-      <div class="thumb"><img width="800" height="954" loading="lazy" src="images/email-dupasquier-3.jpg" alt="Blanket designs in an email campaign"></div>
-      <div class="body">
-        <h3>Email Marketing</h3>
-        <p>Klaviyo campaign design, copy and segmentation across two full collection launches.</p>
-      </div>
-    </a>
+  <section class="container chapter">
+    <div class="text reveal">
+      <span class="eyebrow">Events · Milan Design Week</span>
+      <h2>A drapery installation at Alcova</h2>
+      <p>June 2022. I organised the company's presence: costs and logistics, brochure, press release and networking on site.</p>
+      <a class="more" href="work-events.html">Step inside →</a>
+    </div>
+    <span class="knot"></span>
+    <div class="media reveal"><div class="shots fan">
+      <a href="work-events.html" tabindex="-1"><img width="795" height="918" loading="lazy" src="images/alcova-2.jpg" alt="Printed sheer curtains"></a>
+      <a href="work-events.html" tabindex="-1"><img width="812" height="932" loading="lazy" src="images/alcova-1.jpg" alt="Bar with printed drapery at Alcova"></a>
+      <a href="work-events.html" tabindex="-1"><img width="780" height="925" loading="lazy" src="images/alcova-4.jpg" alt="Curtain detail"></a>
+    </div><p class="credit">Photo credit on the events page</p></div>
+  </section>
 
-    <a href="work-leadgen.html" class="cat-card">
-      <div class="thumb" style="display:flex;align-items:center;justify-content:center;background:var(--accent);">
-        <span style="font-family:'Newsreader',serif;color:var(--paper);font-size:1.5rem;padding:20px;text-align:center;">First contact to qualified lead</span>
-      </div>
-      <div class="body">
-        <h3>Lead Generation</h3>
-        <p>B2B lead generation built from scratch, with channel ROI reporting, at Skillfinder International.</p>
-      </div>
-    </a>
+  <section class="container chapter">
+    <div class="text reveal">
+      <span class="eyebrow">Design and editorial · at Skillfinder International</span>
+      <h2>Location guides for Switzerland and Paris</h2>
+      <p>Info-graphics where I did the layout, copy and photography direction within the company's identity.</p>
+      <a class="more" href="work-design.html">Flip through them →</a>
+    </div>
+    <span class="knot"></span>
+    <div class="media reveal"><div class="shots fan">
+      <a href="work-design.html" tabindex="-1"><img width="794" height="1123" loading="lazy" src="images/design-switzerland-1.jpg" alt="Living in Switzerland graphic"></a>
+      <a href="work-design.html" tabindex="-1"><img width="794" height="1123" loading="lazy" src="images/design-paris-1.jpg" alt="Explore Paris title page"></a>
+      <a href="work-design.html" tabindex="-1"><img width="794" height="1123" loading="lazy" src="images/design-paris-2.jpg" alt="Living in Paris graphic"></a>
+    </div></div>
+  </section>
 
-    <a href="work-ecommerce.html" class="cat-card">
-      <div class="thumb"><img width="800" height="800" loading="lazy" src="images/shop-bedding.jpg" alt="Pillows on a Shopify product photo"></div>
-      <div class="body">
-        <h3>eCommerce &amp; Shopify</h3>
-        <p>Full Shopify ownership: site build, product pages, SEO.</p>
-      </div>
-    </a>
+  <section class="container chapter">
+    <div class="text reveal">
+      <span class="eyebrow">Content and copywriting · at Skillfinder International</span>
+      <h2>Nine B2B articles on finance and tech topics</h2>
+      <p>Published on LinkedIn Pulse, from Core Banking Systems 101 to The Banking Migration to Ireland.</p>
+      <a class="more" href="work-content.html">Read them →</a>
+    </div>
+    <span class="knot"></span>
+    <div class="media reveal"><div class="stack">
+      <a href="work-content.html" tabindex="-1"><img width="909" height="451" loading="lazy" src="images/article-ireland.jpg" alt="The Banking Migration to Ireland"></a>
+      <a href="work-content.html" tabindex="-1"><img width="1024" height="430" loading="lazy" src="images/article-corebanking.jpg" alt="Core Banking Systems 101"></a>
+      <a href="work-content.html" tabindex="-1"><img width="660" height="324" loading="lazy" src="images/article-paris.jpg" alt="Why Choose Paris"></a>
+    </div></div>
+  </section>
+</main>
 
-    <a href="work-events.html" class="cat-card">
-      <div class="thumb"><img width="812" height="932" loading="lazy" src="images/alcova-1.jpg" alt="Drapery installation at Alcova"></div>
-      <div class="body">
-        <h3>Events</h3>
-        <p>Alcova at Milan Design Week 2022: a digitally printed drapery installation.</p>
-      </div>
-    </a>
-
-    <a href="work-design.html" class="cat-card">
-      <div class="thumb"><img width="794" height="1123" loading="lazy" src="images/design-switzerland-1.jpg" alt="Editorial design brochure"></div>
-      <div class="body">
-        <h3>Design &amp; Editorial</h3>
-        <p>Branded info-graphic layouts.</p>
-      </div>
-    </a>
-
-    <a href="work-content.html" class="cat-card">
-      <div class="thumb"><img width="909" height="451" loading="lazy" src="images/article-ireland.jpg" alt="Published articles"></div>
-      <div class="body">
-        <h3>Content &amp; Copywriting</h3>
-        <p>Published B2B thought leadership for a FinTech recruitment audience, LinkedIn Pulse.</p>
-      </div>
-    </a>
-
-    <a href="contact.html" class="cat-card cat-last">
-      <div class="thumb" style="display:flex;align-items:center;justify-content:center;background:var(--ink);">
-        <span style="font-family:'Newsreader',serif;color:var(--paper);font-size:1.6rem;padding:20px;text-align:center;">Let's talk</span>
-      </div>
-      <div class="body">
-        <h3>Get in touch</h3>
-        <p>Open to digital marketing, eCommerce, account management and content roles.</p>
-      </div>
-    </a>
-
-  </div>
+<section class="end">
+  <h2>Let's talk.</h2>
+  <p>Open to digital marketing, eCommerce, account management and content roles across Switzerland and Europe.</p>
+  <a class="btn dark" href="contact.html">Send a message</a>
+  <a class="btn" href="https://linkedin.com/in/lucaziprani" target="_blank" rel="noopener">LinkedIn</a>
 </section>
 
 <footer class="footer">
-  <div class="container footer-inner">
-    <div>
-      <a href="index.html" class="logo">Luca Ziprani</a>
-    </div>
-    <ul class="footer-links">
-      <li><a href="work-paid-social.html">Digital Ads</a></li><li><a href="work-search.html">SEO</a></li>
-      <li><a href="work-email.html">Email</a></li>
-      <li><a href="work-leadgen.html">Lead Generation</a></li>
-      <li><a href="work-ecommerce.html">eCommerce</a></li>
-      <li><a href="work-events.html">Events</a></li>
-      <li><a href="work-design.html">Design</a></li>
-      <li><a href="work-content.html">Writing</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-  <div class="container footer-bottom">
-    &copy; 2026 Luca Ziprani. Milan &amp; Zürich.
-  </div>
+  <ul>
+    <li><a href="work-paid-social.html">Digital Ads</a></li>
+    <li><a href="work-search.html">SEO</a></li>
+    <li><a href="work-email.html">Email</a></li>
+    <li><a href="work-leadgen.html">Lead Generation</a></li>
+    <li><a href="work-ecommerce.html">eCommerce</a></li>
+    <li><a href="work-events.html">Events</a></li>
+    <li><a href="work-design.html">Design</a></li>
+    <li><a href="work-content.html">Writing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div>&copy; 2026 Luca Ziprani. Milan &amp; Zürich.</div>
 </footer>
 
-<script>
-  const toggle = document.getElementById('menuToggle');
-  const links = document.getElementById('navLinks');
-  toggle.addEventListener('click', () => links.classList.toggle('open'));
-  document.querySelectorAll('.has-dropdown > a').forEach(el => {
-    el.addEventListener('click', (e) => {
-      if (window.innerWidth <= 640) {
-        e.preventDefault();
-        el.parentElement.classList.toggle('open');
-      }
-    });
-  });
-</script>
+<script src="site.js?v=2"></script>
 
 </body>
 </html>

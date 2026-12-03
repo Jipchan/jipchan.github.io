@@ -14,29 +14,28 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-inner">
     <a href="index.html" class="logo">Luca Ziprani</a>
-    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
       <li class="has-dropdown">
-        <a>Work</a>
+        <button type="button" class="drop-btn" aria-expanded="false">Work</button>
         <div class="dropdown">
           <a href="work-paid-social.html">Digital Ads</a>
           <a href="work-search.html">SEO &amp; AI Search</a>
           <a href="work-email.html">Email Marketing</a>
           <a href="work-leadgen.html">Lead Generation</a>
-          <a href="work-ecommerce.html">eCommerce Content</a>
+          <a href="work-ecommerce.html">eCommerce</a>
           <a href="work-events.html">Events</a>
           <a href="work-design.html">Design &amp; Editorial</a>
           <a href="work-content.html">Content &amp; Copywriting</a>
         </div>
       </li>
-      <li><a href="contact.html">Contact</a></li>
       <li><a href="contact.html" class="nav-cta">Get in touch</a></li>
     </ul>
   </div>
@@ -53,40 +52,29 @@
     <label>Name<input type="text" name="name" autocomplete="name" required></label>
     <label>Email<input type="email" name="email" autocomplete="email" required></label>
     <label>Message<textarea name="message" rows="6" required></textarea></label>
-    <button type="submit" class="btn btn-primary">Send message</button>
+    <button type="submit" class="btn dark">Send message</button>
     <p class="form-status" id="formStatus" role="status"></p>
     <p class="form-note">Your message is delivered by Web3Forms.</p>
   </form>
-  <p class="lead" style="margin:28px auto 0;"><a href="https://linkedin.com/in/lucaziprani">linkedin.com/in/lucaziprani</a></p>
+  <p class="lead after"><a href="https://linkedin.com/in/lucaziprani">linkedin.com/in/lucaziprani</a></p>
 </section>
 
-<footer class="footer">
-  <div class="container footer-inner">
-    <div><a href="index.html" class="logo">Luca Ziprani</a></div>
-    <ul class="footer-links">
-      <li><a href="work-paid-social.html">Digital Ads</a></li><li><a href="work-search.html">SEO</a></li>
-      <li><a href="work-email.html">Email</a></li>
-      <li><a href="work-leadgen.html">Lead Generation</a></li>
-      <li><a href="work-ecommerce.html">eCommerce</a></li>
-      <li><a href="work-events.html">Events</a></li>
-      <li><a href="work-design.html">Design</a></li>
-      <li><a href="work-content.html">Writing</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-  <div class="container footer-bottom">&copy; 2026 Luca Ziprani. Milan &amp; Zürich.</div>
+<footer class="footer" style="padding-top:44px">
+  <ul>
+    <li><a href="work-paid-social.html">Digital Ads</a></li>
+    <li><a href="work-search.html">SEO</a></li>
+    <li><a href="work-email.html">Email</a></li>
+    <li><a href="work-leadgen.html">Lead Generation</a></li>
+    <li><a href="work-ecommerce.html">eCommerce</a></li>
+    <li><a href="work-events.html">Events</a></li>
+    <li><a href="work-design.html">Design</a></li>
+    <li><a href="work-content.html">Writing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div>&copy; 2026 Luca Ziprani. Milan &amp; Zürich.</div>
 </footer>
 
-<script>
-  const toggle = document.getElementById('menuToggle');
-  const links = document.getElementById('navLinks');
-  toggle.addEventListener('click', () => links.classList.toggle('open'));
-  document.querySelectorAll('.has-dropdown > a').forEach(el => {
-    el.addEventListener('click', (e) => {
-      if (window.innerWidth <= 640) { e.preventDefault(); el.parentElement.classList.toggle('open'); }
-    });
-  });
-</script>
+<script src="site.js?v=2"></script>
 
 <script>
   const form = document.getElementById('contactForm'), status = document.getElementById('formStatus');

@@ -15,43 +15,41 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-inner">
     <a href="index.html" class="logo">Luca Ziprani</a>
-    <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
       <li class="has-dropdown">
-        <a>Work</a>
+        <button type="button" class="drop-btn" aria-expanded="false">Work</button>
         <div class="dropdown">
-          <a href="work-paid-social.html">Digital Ads</a>
+          <a href="work-paid-social.html" aria-current="page">Digital Ads</a>
           <a href="work-search.html">SEO &amp; AI Search</a>
           <a href="work-email.html">Email Marketing</a>
           <a href="work-leadgen.html">Lead Generation</a>
-          <a href="work-ecommerce.html">eCommerce Content</a>
+          <a href="work-ecommerce.html">eCommerce</a>
           <a href="work-events.html">Events</a>
           <a href="work-design.html">Design &amp; Editorial</a>
           <a href="work-content.html">Content &amp; Copywriting</a>
         </div>
       </li>
-      <li><a href="contact.html">Contact</a></li>
       <li><a href="contact.html" class="nav-cta">Get in touch</a></li>
     </ul>
   </div>
 </nav>
 
-<section class="page-hero">
-  <div class="container">
+<header class="page-hero container">
     <span class="eyebrow">Work / Digital Ads</span>
     <h1>Digital Ads</h1>
     <p class="lead">Platforms: Meta, Google, Pinterest, TikTok, Bing and LinkedIn. The Meta creative below was concepted, produced and managed for ZigZagZurich, a Swiss artist-textile eCommerce brand on Shopify. The campaigns spanned prospecting, retargeting, seasonal promotions and giveaways across Facebook and Instagram, combining product photography direction, copywriting in English and German, and full campaign management in Meta Ads Manager.</p>
-  </div>
-</section>
+</header>
 
-<section class="container">
+<main class="sheet">
+<div class="container">
 
   <div class="section">
     <h2>Results</h2>
@@ -126,35 +124,34 @@
     </div>
   </div>
 
+</div>
+</main>
+
+<section class="end">
+  <span class="eyebrow">Next</span>
+  <h2><a href="work-search.html">SEO &amp; AI Search</a></h2>
+  <div class="actions">
+    <a class="btn dark" href="contact.html">Send a message</a>
+    <a class="btn" href="index.html#work">All work</a>
+  </div>
 </section>
 
 <footer class="footer">
-  <div class="container footer-inner">
-    <div><a href="index.html" class="logo">Luca Ziprani</a></div>
-    <ul class="footer-links">
-      <li><a href="work-paid-social.html">Digital Ads</a></li><li><a href="work-search.html">SEO</a></li>
-      <li><a href="work-email.html">Email</a></li>
-      <li><a href="work-leadgen.html">Lead Generation</a></li>
-      <li><a href="work-ecommerce.html">eCommerce</a></li>
-      <li><a href="work-events.html">Events</a></li>
-      <li><a href="work-design.html">Design</a></li>
-      <li><a href="work-content.html">Writing</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-  <div class="container footer-bottom">&copy; 2026 Luca Ziprani. Milan &amp; Zürich.</div>
+  <ul>
+    <li><a href="work-paid-social.html">Digital Ads</a></li>
+    <li><a href="work-search.html">SEO</a></li>
+    <li><a href="work-email.html">Email</a></li>
+    <li><a href="work-leadgen.html">Lead Generation</a></li>
+    <li><a href="work-ecommerce.html">eCommerce</a></li>
+    <li><a href="work-events.html">Events</a></li>
+    <li><a href="work-design.html">Design</a></li>
+    <li><a href="work-content.html">Writing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div>&copy; 2026 Luca Ziprani. Milan &amp; Zürich.</div>
 </footer>
 
-<script>
-  const toggle = document.getElementById('menuToggle');
-  const links = document.getElementById('navLinks');
-  toggle.addEventListener('click', () => links.classList.toggle('open'));
-  document.querySelectorAll('.has-dropdown > a').forEach(el => {
-    el.addEventListener('click', (e) => {
-      if (window.innerWidth <= 640) { e.preventDefault(); el.parentElement.classList.toggle('open'); }
-    });
-  });
-</script>
+<script src="site.js?v=2"></script>
 
 </body>
 </html>
